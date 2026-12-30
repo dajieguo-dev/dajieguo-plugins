@@ -1,0 +1,16 @@
+{
+  "name": "DSH",
+  "version": [
+    1,
+    0,
+    0
+  ],
+  "kind": "harness",
+  "zh": "按工具反馈调整并发和输出预算。重复读取时缩短结果，失败后保留更多诊断。",
+  "en": "Adapt tool budgets to repeated reads and failures. Preserve more diagnostic output on recovery.",
+  "prompts": [
+    "Diagnose the last failed batch using its observed error. Choose a different, narrowly scoped next action and keep a concise record of unresolved issues.",
+    "Identical observations have repeated. Stop polling the same inputs. Narrow the query or use a different evidence source.",
+    "Work in short action and observation cycles. Keep a compact record of progress and unresolved questions. Retrieve only necessary parts of truncated tool outputs when available."
+  ]
+}

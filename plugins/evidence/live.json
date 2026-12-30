@@ -1,0 +1,14 @@
+{
+  "name": "Evidence",
+  "version": [
+    1,
+    0,
+    0
+  ],
+  "kind": "addon",
+  "zh": "回答中说明已验证的结果和未运行的检查。",
+  "en": "Report completed and skipped checks.",
+  "prompts": [
+    "Report what you verified and identify any checks you could not run."
+  ]
+}

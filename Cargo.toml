@@ -20,3 +20,6 @@ djg-plugins = { path = "../dajieguo/crates/djg-plugins" }
 [dev-dependencies]
 tempfile = "3"
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+base64 = "0.23"
+serde_json = "1"
+wasmi = { version = "2.0.6", default-features = false, features = ["stable", "std", "validate", "portable-dispatch"] }

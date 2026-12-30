@@ -1,0 +1,12 @@
+{
+  "name": "No Exec",
+  "version": [
+    1,
+    0,
+    0
+  ],
+  "kind": "addon",
+  "zh": "隐藏并阻止执行类工具，包括 bash。其他类型的工具仍可能有副作用。",
+  "en": "Hide and block execution tools including bash. Other tools may still have side effects.",
+  "prompts": []
+}

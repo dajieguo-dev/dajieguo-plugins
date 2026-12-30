@@ -1,0 +1,15 @@
+{
+  "name": "Pi",
+  "version": [
+    1,
+    0,
+    0
+  ],
+  "kind": "harness",
+  "zh": "精简为读取、写入、编辑和命令工具，串行执行。保留分页和退出规划。",
+  "en": "Use read, write, edit and shell tools serially. Keep pagination and plan exit available.",
+  "prompts": [
+    "Work directly with the available core tools. Read only the relevant file ranges, make a small change and verify it.",
+    "Inspect the precise failure and select one simpler action within the available tools."
+  ]
+}

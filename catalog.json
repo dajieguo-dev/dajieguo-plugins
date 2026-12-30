@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "plugins": [
+    {
+      "name": "Codex",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "kind": "harness",
+      "zh": "分阶段编程。并行探索，修改后切换到验证，遇到失败逐项排查。",
+      "en": "Parallel exploration, post-edit verification and serial failure recovery.",
+      "prompts": [
+        "While planning, inspect independent sources together if available. Identify ambiguities, risks and test criteria before proposing changes.",
+        "Change the diagnostic approach. Isolate one failing assumption at a time and check the result before trying another change.",
+        "Inspect the diff and run the narrowest relevant checks allowed by the user. Distinguish observed results from untested behavior. Continue with remaining tasks.",
+        "For complex changes, keep a short progress plan using the available task list. Group independent reads, preserve unrelated changes and make focused edits."
+      ],
+      "id": "codex",
+      "sha256": "7662be3d766b84a493da4c3b6ed814799b3a0a6ecfed11c501eae1eb2796f2b3",
+      "wasm": "AGFzbQEAAAABBgFgAX8BfwMCAQAFAwEAAQcTAgZtZW1vcnkCAAZkamdfdjEAAAouASwAAkAgAEEIcUUNAEGBCA8LAkAgAEEDcUUNAEGCAg8LQYMEQYQMIABBBHEbCw=="
+    },
+    {
+      "name": "DSH",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "kind": "harness",
+      "zh": "按工具反馈调整并发和输出预算。重复读取时缩短结果，失败后保留更多诊断。",
+      "en": "Adapt tool budgets to repeated reads and failures. Preserve more diagnostic output on recovery.",
+      "prompts": [
+        "Diagnose the last failed batch using its observed error. Choose a different, narrowly scoped next action and keep a concise record of unresolved issues.",
+        "Identical observations have repeated. Stop polling the same inputs. Narrow the query or use a different evidence source.",
+        "Work in short action and observation cycles. Keep a compact record of progress and unresolved questions. Retrieve only necessary parts of truncated tool outputs when available."
+      ],
+      "id": "dsh",
+      "sha256": "5c5bdf7b7c5e98d7434d4fc1edf7d1ed33b41a71e7308a48c296804fe034afca",
+      "wasm": "AGFzbQEAAAABBgFgAX8BfwMCAQAFAwEAAQcTAgZtZW1vcnkCAAZkamdfdjEAAAodARsAQYGCwABBgoIIQYOGICAAQQJxGyAAQQFxGws="
+    },
+    {
+      "name": "Evidence",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "kind": "addon",
+      "zh": "回答中说明已验证的结果和未运行的检查。",
+      "en": "Report completed and skipped checks.",
+      "prompts": [
+        "Report what you verified and identify any checks you could not run."
+      ],
+      "id": "evidence",
+      "sha256": "1fdea90034747fa6023f90c011eb43193425643feed48c45de17dcb3ff73fec2",
+      "wasm": "AGFzbQEAAAABBgFgAX8BfwMCAQAFAwEAAQcTAgZtZW1vcnkCAAZkamdfdjEAAAoGAQQAQQEL"
+    },
+    {
+      "name": "No Exec",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "kind": "addon",
+      "zh": "隐藏并阻止执行类工具，包括 bash。其他类型的工具仍可能有副作用。",
+      "en": "Hide and block execution tools including bash. Other tools may still have side effects.",
+      "prompts": [],
+      "id": "no-exec",
+      "sha256": "fe61e7be20b02676e001beb4706b6a642a1d135f44b6c0ceb6ffd7d617d541a5",
+      "wasm": "AGFzbQEAAAABBgFgAX8BfwMCAQAFAwEAAQcTAgZtZW1vcnkCAAZkamdfdjEAAAoJAQcAQYCAgBAL"
+    },
+    {
+      "name": "Pi",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "kind": "harness",
+      "zh": "精简为读取、写入、编辑和命令工具，串行执行。保留分页和退出规划。",
+      "en": "Use read, write, edit and shell tools serially. Keep pagination and plan exit available.",
+      "prompts": [
+        "Work directly with the available core tools. Read only the relevant file ranges, make a small change and verify it.",
+        "Inspect the precise failure and select one simpler action within the available tools."
+      ],
+      "id": "pi",
+      "sha256": "18278d997b440324dcec6bc97df0350d7d24a092f453b1297b65d1c4ed6f3608",
+      "wasm": "AGFzbQEAAAABBgFgAX8BfwMCAQAFAwEAAQcTAgZtZW1vcnkCAAZkamdfdjEAAAoPAQ0AIABBAXFBgYKACGoL"
+    }
+  ]
+}

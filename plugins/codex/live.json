@@ -1,0 +1,17 @@
+{
+  "name": "Codex",
+  "version": [
+    1,
+    0,
+    0
+  ],
+  "kind": "harness",
+  "zh": "分阶段编程。并行探索，修改后切换到验证，遇到失败逐项排查。",
+  "en": "Parallel exploration, post-edit verification and serial failure recovery.",
+  "prompts": [
+    "While planning, inspect independent sources together if available. Identify ambiguities, risks and test criteria before proposing changes.",
+    "Change the diagnostic approach. Isolate one failing assumption at a time and check the result before trying another change.",
+    "Inspect the diff and run the narrowest relevant checks allowed by the user. Distinguish observed results from untested behavior. Continue with remaining tasks.",
+    "For complex changes, keep a short progress plan using the available task list. Group independent reads, preserve unrelated changes and make focused edits."
+  ]
+}
