@@ -1,0 +1,22 @@
+[package]
+name = "djg-community-plugins"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+license = "MIT"
+repository = "https://github.com/dajieguo-dev/dajieguo-plugins"
+description = "Opt-in community Rust plugins for Dajieguo"
+publish = false
+
+[features]
+default = []
+evidence = []
+no-exec = []
+
+[dependencies]
+djg-core = { path = "../dajieguo/crates/djg-core" }
+djg-plugins = { path = "../dajieguo/crates/djg-plugins" }
+
+[dev-dependencies]
+tempfile = "3"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
